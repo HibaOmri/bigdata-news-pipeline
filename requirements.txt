@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+lxml
+fake-useragent
+langdetect
+confluent-kafka
+hdfs
+pandas
+sqlalchemy
+psycopg2-binary
+great-expectations
